@@ -23,6 +23,6 @@ for fichier in sorted(racine.glob("*.json")):
         for p in problemes:
             print(f"   - {list(p.path)}: {p.message}")
     else:
-        print(f"✅ {fichier.name}")
+        print(f"{fichier.name}")
 
 sys.exit(1 if erreurs else 0)
