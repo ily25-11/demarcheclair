@@ -1,13 +1,23 @@
 {
+  "cout": {
+    "note": "Droits de timbre: 75 Dhs (majeurs et mineurs de 12 ans et plus), 50 Dhs (moins de 12 ans). À confirmer pour les MRE.",
+    "montant_dh": null
+  },
+  "lieu": "Consulat du Maroc du pays de résidence (à confirmer)",
   "slug": "cnie-mre-consulat",
-  "demarche": "cnie",
-  "scenario": "mre-consulat",
-  "langue": "fr",
+  "delai": null,
   "titre": "Demander ou renouveler sa CNIE depuis l'étranger (MRE)",
-  "resume": "Pour un Marocain résidant à l'étranger, l'attestation d'immatriculation consulaire (avec l'adresse) remplace le certificat de résidence. Les autres pièces sont les mêmes que pour une demande au Maroc.",
-  "conditions": [
-    "Marocain résidant à l'étranger"
+  "etapes": [
+    {
+      "ordre": 1,
+      "texte": "Réunir les pièces demandées (voir la liste ci-dessus)."
+    },
+    {
+      "ordre": 2,
+      "texte": "Si tu as rempli le formulaire de pré-demande, l'apporter dûment rempli."
+    }
   ],
+  "langue": "fr",
   "pieces": [
     {
       "nom": "Attestation d'immatriculation consulaire",
@@ -35,36 +45,26 @@
       "obligatoire": false
     }
   ],
-  "etapes": [
-    {
-      "ordre": 1,
-      "texte": "Réunir les pièces demandées (voir la liste ci-dessus)."
-    },
-    {
-      "ordre": 2,
-      "texte": "Si tu as rempli le formulaire de pré-demande, l'apporter dûment rempli."
-    }
-  ],
-  "cout": {
-    "montant_dh": null,
-    "note": "Droits de timbre: 75 Dhs (majeurs et mineurs de 12 ans et plus), 50 Dhs (moins de 12 ans). À confirmer pour les MRE."
-  },
-  "delai": null,
-  "lieu": "Consulat du Maroc du pays de résidence (à confirmer)",
+  "resume": "Pour un Marocain résidant à l'étranger, l'attestation d'immatriculation consulaire (avec l'adresse) remplace le certificat de résidence. Les autres pièces sont les mêmes que pour une demande au Maroc.",
+  "statut": "brouillon",
   "sources": [
     {
       "nom": "cnie.ma, rubrique « Procédures »",
       "url": "https://www.cnie.ma"
     }
   ],
-  "date_derniere_verification": "2026-11-12",
-  "statut": "brouillon",
   "version": 1,
+  "demarche": "cnie",
+  "scenario": "mre-consulat",
+  "conditions": [
+    "Marocain résidant à l'étranger"
+  ],
   "points_a_verifier": [
     "Où et comment déposer le dossier à l'étranger (consulat ? rendez-vous en ligne ?)",
     "Le dépôt et les empreintes se font-ils obligatoirement en personne ?",
     "Les droits de timbre sont-ils les mêmes pour les MRE ?",
     "Délai et mode de remise de la carte (retrait au consulat, envoi) ?",
     "Les démarches diffèrent-elles selon le pays ou le consulat ?"
-  ]
+  ],
+  "date_derniere_verification": "2026-11-28"
 }
