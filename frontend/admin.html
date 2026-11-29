@@ -416,8 +416,8 @@ async function ecranQualite() {
   const taux = chat.total ? Math.round(100 * chat.hors_base / chat.total) : 0;
 
   const carte = (valeur, texte) => h("div", { class: "card" }, h("b", { style: "display:block;font:700 2rem var(--disp)" }, valeur), h("span", { class: "muted" }, texte));
-  const lien = f => h("a", { href: `#/fiche/${f.slug}/${f.langue}` }, h("span", { dir: "auto" }, f.titre), " (" + f.langue.toUpperCase() + ")");
-  const liste = (items, vide) => items.length ? h("ul", {}, items.map(i => h("li", {}, i))) : h("p", { class: "muted" }, vide);
+  const lien = f => h("a", { href: `#/fiche/${f.slug}/${f.langue}` }, f.titre, " (" + f.langue.toUpperCase() + ")");
+  const liste = (items, vide) => items.length ? h("ul", {}, items.map(i => Array.isArray(i) ? h("li", { dir: "auto" }, h("div", {}, i[0]), h("div", { class: "muted", style: "font-size:.9rem" }, i.slice(1).map((x, k) => k === 0 && typeof x === "string" ? x.replace(/^\s*[·:]\s*/, "") : x))) : h("li", { dir: "auto" }, i))) : h("p", { class: "muted" }, vide);
 
   show(
     h("h1", { style: "margin-bottom:14px" }, "Qualité"),
